@@ -1,5 +1,7 @@
 # Steven Ammer
 
+Read the [project field guide](FIELD_GUIDE.md) for the build story, the failures, and the source receipts.
+
 I spent 15 years in consumer phone sales as an agent, supervisor and trainer, and I still work the phones. Now I build AI workflows people can check. I write the specs, I try to break what comes back, and I decide what ships.
 
 I'm learning in public, so some of this is rough on purpose.
