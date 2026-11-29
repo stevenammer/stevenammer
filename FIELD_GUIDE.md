@@ -26,6 +26,12 @@ The answers have different sizes. One is a test. One is a source record. One is 
 
 You can read these books as stories, then open the project files and decide whether the story holds. If you only have time for one thing, pick the failure that sounds like a problem you have. Check how it was found. Then bring the check home.
 
+## Follow one decision through
+
+Start with the material that names the problem. The public README tells you what the builder wanted. A dated decision or archived draft can tell you why one approach won. A case study, source file or test shows what happened after the idea met the machine. A human using it at work would be a further piece of evidence. Look for it where the project says it exists.
+
+This is also a way to read your own projects. Pick one thing you changed when the first design failed. Keep the old version of the choice, the observation that changed your mind and the check you'd run again. If you can show all three, somebody else can get to the useful part without meeting an enthusiastic robot in a parking lot.
+
 ## Receipts
 
 - [Profile and featured projects](https://github.com/stevenammer/stevenammer/blob/254a9c645efbed9b72092d540bf0cb63278ccc6e/README.md). Project roles and public project map.
