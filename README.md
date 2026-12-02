@@ -23,6 +23,11 @@ My weekly AI newsletter, and the workshop behind it: every issue, the prompts, t
 **[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send)**
 A free, open-source way for any organization to fix the problems everyone already knows about with AI, and to do it the right way. Nothing counts until the people doing the work say it helps. Building in public.
 
+**Research, published win or lose.** I write the pass and fail rules down before every run.
+
+- **[Routing model surgery](https://github.com/stevenammer/routing-model-surgery):** can you edit one spot inside a small AI model to change whether it sends a request to the cloud? I trained it until it got 512 of 512 right, and the edit still flipped 0 of 512. The decision is real; it just isn't stored in one swappable spot.
+- **[Voice agent reserve study](https://github.com/stevenammer/voice-agent-reserve-study):** does keeping one speech worker free make a voice AI answer faster on a cheap laptop? It cut worker collisions from 91% to 18%, and callers didn't wait one bit less.
+
 The matching [project and training-document covers](assets/featured/README.md) have editable vector sources and ready-to-use images.
 
 ## How I work
