@@ -19,7 +19,11 @@ My individual C assignments and shared group projects from 2013 and 2014, bugs a
 
 **[If I Could, Would You?](https://github.com/stevenammer/if-i-could-would-you)**
 My weekly AI newsletter, and the workshop behind it: every issue, the prompts, the explainers, and how an issue actually gets made. Read every issue [here on GitHub](https://github.com/stevenammer/if-i-could-would-you/tree/main/issues), or [on LinkedIn](https://www.linkedin.com/newsletters/if-i-could-would-you%3F-7521263683642056705/).
-You can already [play the Issue 6 preview](https://stevenammer.github.io/if-i-could-would-you/).
+
+- [Read Issue 6](https://stevenammer.github.io/if-i-could-would-you/issue/) and [play the interactive explainer](https://stevenammer.github.io/if-i-could-would-you/).
+- [Try the Issue 7 practice session](https://stevenammer.github.io/if-i-could-would-you/issue-7/).
+- [See how I built training for the sales floor](https://github.com/stevenammer/if-i-could-would-you/blob/main/docs/original-sales-enablement.md).
+- [Download the Bright Beginnings Three Little Pigs book and read-aloud](https://github.com/stevenammer/if-i-could-would-you/releases/tag/bright-beginnings-three-little-pigs).
 
 **[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send)**
 A free, open-source way for any organization to fix the problems everyone already knows about with AI, and to do it the right way. Nothing counts until the people doing the work say it helps. Building in public.
