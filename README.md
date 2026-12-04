@@ -22,8 +22,10 @@ My weekly AI newsletter, and the workshop behind it: every issue, the prompts, t
 
 - [Read Issue 6](https://stevenammer.github.io/if-i-could-would-you/issue/) and [play the interactive explainer](https://stevenammer.github.io/if-i-could-would-you/).
 - [Try the Issue 7 practice session](https://stevenammer.github.io/if-i-could-would-you/issue-7/).
-- [See how I built training for the sales floor](https://github.com/stevenammer/if-i-could-would-you/blob/main/docs/original-sales-enablement.md).
 - [Download the Bright Beginnings Three Little Pigs book and read-aloud](https://github.com/stevenammer/if-i-could-would-you/releases/tag/bright-beginnings-three-little-pigs).
+
+**[Reluctant Salesman](https://github.com/stevenammer/reluctant-salesman)**
+I kept hearing the same calls go sideways, so I started writing tips people could try on the next one. That turned into 31 weekly lessons, a supervisor handbook, and a five-day training program.
 
 **[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send)**
 A free, open-source way for any organization to fix the problems everyone already knows about with AI, and to do it the right way. Nothing counts until the people doing the work say it helps. Building in public.
