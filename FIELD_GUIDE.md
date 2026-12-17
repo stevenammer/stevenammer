@@ -1,37 +1,53 @@
-# A Field Guide to the Things on This Profile
+# A field guide to everything on this profile
 
-*Reader's edition · Nov 29, 2026*
+*Updated December 17, 2026. Written with AI help, in my voice, from my newsletters. Every project links to its own field guide and its receipts, so you don't have to take my word for any of it.*
 
-*Projects directed by Steven Ammer. This introduction and the field guides are AI-assisted. The original work carries its own credits.*
+## The short version
+
+I'm a phone sales guy who fell into building with AI this year and couldn't stop. Ten public repos later, here's the honest map.
+
+I'm not in IT. My degree is an associate's that took me ten years. What I do have is 15 years on sales floors, and a habit I picked up there: decide what good looks like before the call, then listen to what actually happened. That habit is the thread that ties all of this together.
 
 ## Start with the phones
 
-A surprising amount of technology makes sense if you've spent enough time answering the telephone. You're there to help a real person. Something on a screen insists you belong in a different workflow. A third party has measured your progress and will be horrified to learn, in due course, that they measured the wrong thing.
+Every one of these projects started with a person on the other end of something.
 
-Steven spent fifteen years in consumer phone sales as an agent, supervisor and trainer. These days the tools include agents of another kind. He writes specs, tests the results and decides what ships. The profile says plainly that agents write much of the code now. That division of labor is one of the things worth inspecting.
+On a sales floor you're there to help a real human. The script, the system and the scoreboard all have opinions about how that should go. Usually at least one of them is measuring the wrong thing. I spent years learning to notice that, and then years teaching other people to notice it.
 
-## Pick the problem you recognize
+So when I started building with AI, I did the same thing. I don't trust the demo. I trust the test I wrote down before the demo.
 
-- [See / Spec / Send](https://github.com/stevenammer/see-spec-send) follows an idea from the people doing the work through a trial they can judge. Start with the refusal demo and ask who gets to say the work helped.
-- [E.F.F.O.R.T.](https://github.com/stevenammer/effort-demo) is a synthetic walkthrough of a thought-capture app. Start with the case study. A date that never existed is plenty of trouble for a system that wants to help you remember things.
-- [Interview Coach](https://github.com/stevenammer/interview-coach) is an interview practice tool that grounds its feedback in facts you confirm. Compare a draft answer with the facts behind it. The sentence might sound considerably better before that exercise.
-- [Before the Vibes](https://github.com/stevenammer/before-the-vibes) preserves school-era C assignments and shared projects. The finished word search is still missing. There are several things to learn from finding that out, starting with what the archive can prove.
-- [If I Could, Would You?](https://github.com/stevenammer/if-i-could-would-you) is the workshop behind Steven's newsletter. There are finished issues, source files, a scrapped draft, and a screening of the animated book. The source sits close enough to the work that you can see the mistakes.
+## The work, in the order I'd show you
 
-## All the spectacularly small questions
+1. **[Reluctant Salesman](https://github.com/stevenammer/reluctant-salesman/blob/main/FIELD_GUIDE.md).** The training I wrote at Bluegreen in 2017 and 2018. Thirty-one tips, 32 newsletters, a supervisor handbook and a five-day program. No AI anywhere near it. This is the baseline.
+2. **[If I Could, Would You?](https://github.com/stevenammer/if-i-could-would-you/blob/main/FIELD_GUIDE.md).** My newsletter. Same job as the tips, new subject. I teach myself something about AI, then try to teach it to you without the jargon.
+3. **[Interview Coach](https://github.com/stevenammer/interview-coach/blob/main/FIELD_GUIDE.md).** Interview practice that won't let the AI put words in your mouth. Every claim has to trace back to a fact you confirmed.
+4. **[E.F.F.O.R.T.](https://github.com/stevenammer/effort-demo/blob/main/FIELD_GUIDE.md).** A thought-capture app for brains like mine. It never loses the original, and nothing becomes a task unless you pick it.
+5. **[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send/blob/main/FIELD_GUIDE.md).** Lets the people who feel a problem at work get it fixed, and only lets them say whether the fix helped.
+6. **[Local agents experiment](https://github.com/stevenammer/local-agents-experiment/blob/main/FIELD_GUIDE.md).** Can cheap models do the typing while the expensive one does the thinking? Still running.
+7. **[Routing model surgery](https://github.com/stevenammer/routing-model-surgery/blob/main/FIELD_GUIDE.md).** I tried to edit one spot inside a small model's brain. It changed nothing. I published that.
+8. **[Voice agent reserve study](https://github.com/stevenammer/voice-agent-reserve-study/blob/main/FIELD_GUIDE.md).** A fix that worked exactly as designed and still didn't help a single caller.
+9. **[Before the Vibes](https://github.com/stevenammer/before-the-vibes/blob/main/FIELD_GUIDE.md).** My college C code from 2013 and 2014, so you can see where I started. It's rough. That's the point.
 
-Each guide picks a thing the builder wanted to happen and looks for the receipt. Did the file play? Could the wrong person mark a trial done? Did the date survive a round trip through storage? Did the result replicate?
+## What I'm actually good at
 
-The answers have different sizes. One is a test. One is a source record. One is a story the maker wrote down. Sometimes the answer is that a test was run and the thing failed. It would be possible to put all four in one panel labeled Proof. GitHub has kindly provided enough room to leave them apart.
+Not the code. Agents write most of it now, and I say so on every project.
 
-You can read these books as stories, then open the project files and decide whether the story holds. If you only have time for one thing, pick the failure that sounds like a problem you have. Check how it was found. Then bring the check home.
+What I bring is the part a good trainer brings. I write down what done looks like. I try to break it on purpose. I keep the failures where people can see them. And I explain it so somebody who isn't me can use it on Monday.
 
-## Follow one decision through
+If you're reading this because you're hiring for training, enablement or call center leadership, that's the job. I've just been doing it on robots lately.
 
-Start with the material that names the problem. The public README tells you what the builder wanted. A dated decision or archived draft can tell you why one approach won. A case study, source file or test shows what happened after the idea met the machine. A human using it at work would be a further piece of evidence. Look for it where the project says it exists.
+## How to check me
 
-This is also a way to read your own projects. Pick one thing you changed when the first design failed. Keep the old version of the choice, the observation that changed your mind and the check you'd run again. If you can show all three, somebody else can get to the useful part without meeting an enthusiastic robot in a parking lot.
+Every project has three things:
+
+- **A README** that says what I wanted to happen.
+- **A field guide** that tells the story, including what broke.
+- **Receipts.** Test results, preregistrations, run logs or the original files.
+
+Pick the failure that sounds like a problem you've had. See how I found it. Then steal the check.
 
 ## Receipts
 
-- [Profile and featured projects](https://github.com/stevenammer/stevenammer/blob/254a9c645efbed9b72092d540bf0cb63278ccc6e/README.md). Project roles and public project map.
+- [Profile README](README.md): the project map and how I work.
+- [Issue 7 wrap-up](https://github.com/stevenammer/if-i-could-would-you/blob/main/issues/issue-07.md#wrap-up): everything I built in the first seven weeks of the newsletter, in one list.
+- [Reluctant Salesman README](https://github.com/stevenammer/reluctant-salesman/blob/main/README.md): what I wrote at Bluegreen and what's my own account.
