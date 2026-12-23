@@ -6,14 +6,14 @@ Now I build things with AI. Agents write most of the code. I write the spec, I t
 
 I'm looking for sales training, sales enablement or contact center leadership work. My [portfolio is here](https://steven-ammer.netlify.app/me.html).
 
-These are my own projects and demos, not tools running at a company. I'm learning in public, so some of it's rough on purpose. If you've only got five minutes, read the [field guide to this profile](FIELD_GUIDE.md). It's the whole story in plain English.
-
 ## Start here
 
 - **Curious where the phone floor is headed?** Walk through [the call center of the future](https://steven-ammer.netlify.app/call-center.html), a fictional, scripted demo of how one call could go.
 - **Hiring for training or enablement?** Start with [Reluctant Salesman](https://github.com/stevenammer/reluctant-salesman), the training I wrote by hand in 2017 and 2018. Then read [If I Could, Would You?](https://github.com/stevenammer/if-i-could-would-you), the newsletter where I teach AI the same way.
 - **Want to see a tool?** Try the [Interview Coach](https://ammer-interview-coach-app.netlify.app/) or the [E.F.F.O.R.T. walkthrough](https://stevenammer.github.io/effort-demo/). Both run free in your browser.
 - **Want proof I'll tell you when I'm wrong?** Read the research. Every experiment has its pass and fail rules written down before the run, and I publish the losses.
+
+These are my own projects and demos, not tools running at a company. I'm learning in public, so some of it's rough on purpose. If you've only got five minutes, read the [field guide to this profile](FIELD_GUIDE.md). It's the whole story in plain English.
 
 ## Teaching
 
