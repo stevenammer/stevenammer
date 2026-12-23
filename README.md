@@ -4,13 +4,16 @@ I spent 15 years selling on the phones as an agent, a supervisor and a trainer. 
 
 Now I build things with AI. Agents write most of the code. I write the spec, I try to break what comes back, and I decide what ships. Turns out that's the same job I did on a sales floor: say what good looks like, watch what actually happens, and coach the gap.
 
-I'm learning in public, so some of this is rough on purpose. If you've only got five minutes, read the [field guide to this profile](FIELD_GUIDE.md). It's the whole story in plain English.
+I'm looking for sales training, sales enablement or contact center leadership work. My [portfolio is here](https://steven-ammer.netlify.app/me.html).
 
 ## Start here
 
+- **Curious where the phone floor is headed?** Walk through [the call center of the future](https://steven-ammer.netlify.app/call-center.html), a fictional, scripted demo of how one call could go.
 - **Hiring for training or enablement?** Start with [Reluctant Salesman](https://github.com/stevenammer/reluctant-salesman), the training I wrote by hand in 2017 and 2018. Then read [If I Could, Would You?](https://github.com/stevenammer/if-i-could-would-you), the newsletter where I teach AI the same way.
 - **Want to see a tool?** Try the [Interview Coach](https://ammer-interview-coach-app.netlify.app/) or the [E.F.F.O.R.T. walkthrough](https://stevenammer.github.io/effort-demo/). Both run free in your browser.
 - **Want proof I'll tell you when I'm wrong?** Read the research. Every experiment has its pass and fail rules written down before the run, and I publish the losses.
+
+These are my own projects and demos, not tools running at a company. I'm learning in public, so some of it's rough on purpose. If you've only got five minutes, read the [field guide to this profile](FIELD_GUIDE.md). It's the whole story in plain English.
 
 ## Teaching
 
@@ -26,20 +29,20 @@ My weekly AI newsletter and the workshop behind it. Seven issues so far, most wi
 
 ## Tools
 
+**[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send)**
+A free, open-source way for the people at a company to fix the problems everybody already knows about. AI does the building. The people who do the work decide if it helped, and the people who wrote or approved the idea don't get a vote. [Watch the demo refuse to let anyone cheat](https://stevenammer.github.io/see-spec-send/).
+
 **[Interview Coach](https://github.com/stevenammer/interview-coach)**
 Practice interviews with AI feedback that only uses facts you've confirmed about yourself. The sample workspace is my own practice, drafts and gaps included. Free to use, MIT licensed.
 
 **[E.F.F.O.R.T.](https://github.com/stevenammer/effort-demo)**
 A thought-capture app for brains like mine. It never loses your original and never turns a thought into a chore unless you say so. [Try the walkthrough](https://stevenammer.github.io/effort-demo/) or read the [case study](https://github.com/stevenammer/effort-demo/blob/main/docs/CASE_STUDY.md) on how I break my own specs.
 
-**[See it. Spec it. Send it.](https://github.com/stevenammer/see-spec-send)**
-A free, open-source way for the people at a company to fix the problems everybody already knows about. AI does the building. The people who do the work decide if it helped, and the people who wrote or approved the idea don't get a vote. [Watch the demo refuse to let anyone cheat](https://stevenammer.github.io/see-spec-send/).
-
 ## Research, published win or lose
 
 - **[Local agents experiment](https://github.com/stevenammer/local-agents-experiment):** can free and local models write the code so the expensive model only has to think? Early screening numbers, and so far the most useful finding is that my own ruler was broken.
 - **[Routing model surgery](https://github.com/stevenammer/routing-model-surgery):** can you edit one spot inside a small AI model to change whether it sends a request to the cloud? I trained it until it got 512 of 512 right, and the edit still flipped 0 of 512.
-- **[Voice agent reserve study](https://github.com/stevenammer/voice-agent-reserve-study):** does keeping one speech worker free make a voice AI answer faster on a cheap laptop? It cut worker collisions from 91% to 18%, and callers didn't wait one bit less.
+- **[Voice agent reserve study](https://github.com/stevenammer/voice-agent-reserve-study):** does keeping one speech worker free make a voice AI answer faster on a cheap laptop? Replies that started with all three speech workers busy dropped from 91% to 18%, and callers didn't wait one bit less.
 
 ## Archive
 
