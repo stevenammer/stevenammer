@@ -37,7 +37,7 @@ A free, open-source way for the people at a company to fix the problems everybod
 
 ## Research, published win or lose
 
-**[Everything I've tested, in one list](research/README.md).** 41 small experiments: what I asked, what happened, how far to trust it, and what would make it worth trying again. If you use an AI assistant, point it at [the version made for it](research/index.json).
+**[Everything I've tested, in one list](research/README.md).** 44 small experiments: what I asked, what happened, how far to trust it, and what would make it worth trying again. If you use an AI assistant, point it at [the version made for it](research/index.json).
 
 - **[Local agents experiment](https://github.com/stevenammer/local-agents-experiment):** can free and local models write the code so the expensive model only has to think? Early screening numbers, and so far the most useful finding is that my own ruler was broken.
 - **[Routing model surgery](https://github.com/stevenammer/routing-model-surgery):** can you edit one spot inside a small AI model to change whether it sends a request to the cloud? I trained it until it got 512 of 512 right, and the edit still flipped 0 of 512.

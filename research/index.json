@@ -17,7 +17,7 @@
    "question": "Can plain arithmetic tell what a caller means, with no AI call?",
    "answer": "yes",
    "finding": "A small trained word matcher got 66% and 71% right on two exams. The old phrase lists got 47% and 48%.",
-   "limit": "Made-up callers. About a third of lines are still wrong, and it is worse on dates.",
+   "limit": "Made-up callers, and one writer made both exams. About a third of lines are still wrong. It is worse on dates, and on price in the first exam.",
    "try_again_when": "You have real, consented caller lines to test on.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "made-up caller lines",
@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -38,7 +38,7 @@
    "question": "Does a better reader help once it is wired into the call?",
    "answer": "mixed",
    "finding": "Lines read right went from 32% to 45%. More requests for a person went unanswered in whole calls. The older reader had never changed a reply at all.",
-   "limit": "Callers did not react to what the seller said.",
+   "limit": "Callers did not react to what the seller said. The call records are private, so the check only reads published results.",
    "try_again_when": "Always. Check that a new part changes the output before you credit it.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "made-up calls",
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -59,7 +59,7 @@
    "question": "Does answering the caller before the script help?",
    "answer": "yes",
    "finding": "Replies that answered went from 22.6% to 33.2%. The first count said 51.8%, because it gave credit for \"I don't know\".",
-   "limit": "AI callers and an AI marker. Several fixes changed together. The 16 unread callers alone were too close to call.",
+   "limit": "AI callers and an AI marker. Three changes were tested together. The 16 unread callers alone were too close to call, and lines without a question mark may do worse.",
    "try_again_when": "You can test on people, or test each fix by itself.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "96 made-up callers",
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -79,28 +79,28 @@
    "topic": "Phone calls on rules",
    "question": "Can rules hear \"stop calling me\" in unusual words?",
    "answer": "no",
-   "finding": "Missed requests fell from 118 to 13 of 200, but 54 of 200 other people were bothered by mistake.",
-   "limit": "Not good enough for real calls. That exam was scored three times, so it is used up.",
-   "try_again_when": "A fresh sealed exam is scored.",
+   "finding": "With word rules and a small trained hint, ignored requests fell from 118 to 13 of 200. Other people bothered by mistake rose from 14 to 54.",
+   "limit": "That exam was scored three times. A fresh one did much worse.",
+   "try_again_when": "Never on its own. Use the fresh exam.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "made-up caller lines",
    "check": "python3 4-stop-calling-me/check.py",
    "reuse": "reference",
-   "superseded_by": null,
+   "superseded_by": "call-stop-fresh",
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
-    "must_contain": "The best hint missed 13 of 200 stops"
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
+    "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
   },
   {
    "id": "call-recorded-lines",
    "topic": "Phone calls on rules",
-   "question": "Can every line be recorded before the call and joined live?",
-   "answer": "yes",
-   "finding": "Joining took 0 to 1 ms. Making a reply live took about 3 seconds in the middle case.",
+   "question": "Can sentences be recorded before the call and joined live?",
+   "answer": "yes, for speed",
+   "finding": "For the lines these calls used, joining took under 1 ms. Making a reply live took about 3 seconds in the middle case.",
    "limit": "This is the joining step only, not the whole wait. Nobody has judged how it sounds.",
    "try_again_when": "People have compared joined and whole lines by ear.",
    "hardware": "Intel N100 laptop, 16 GB",
@@ -111,8 +111,8 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
-    "must_contain": "took 0 to 1 millisecond"
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
+    "must_contain": "took 0.2 to 0.7 milliseconds"
    },
    "production_ready": false
   },
@@ -132,8 +132,71 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "3004ed17e7d1a0da452667452a351854b70808e3",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
     "must_contain": "the answer is no"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "call-topics",
+   "topic": "Phone calls on rules",
+   "question": "Can a small trained matcher tell which question a caller is asking?",
+   "answer": "not yet",
+   "finding": "On a fresh exam, right replies went from 38.0% to 66.3%. But 3.8% of questions still got \"take you off the list?\" or an ended call, and the limit was 2%.",
+   "limit": "Made-up single lines. An honest \"I don't know\" counts as right for questions the seller has no facts for.",
+   "try_again_when": "The next fresh exam is scored.",
+   "hardware": "Intel N100 laptop, 16 GB",
+   "data": "600 made-up caller lines",
+   "check": "python3 7-what-are-they-asking/check.py",
+   "reuse": "reusable",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/call-without-ai",
+    "path": "7-what-are-they-asking/README.md",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
+    "must_contain": "went from 38.0% to 66.3%"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "call-stop-fresh",
+   "topic": "Phone calls on rules",
+   "question": "Does hearing \"stop calling me\" hold up on lines it has never seen?",
+   "answer": "no",
+   "finding": "It ignored 30 of 200 requests. The limit was 5. Most of the ignored ones were indirect, like \"Desist.\"",
+   "limit": "Made-up single lines, not calls.",
+   "try_again_when": "You have a new way to catch indirect requests, and a fresh exam.",
+   "hardware": "Intel N100 laptop, 16 GB",
+   "data": "500 made-up caller lines",
+   "check": "python3 8-stop-fresh-exam/check.py",
+   "reuse": "reusable",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/call-without-ai",
+    "path": "8-stop-fresh-exam/README.md",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
+    "must_contain": "the engine ignored 30 of 200 requests to stop"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "call-words-or-meaning",
+   "topic": "Phone calls on rules",
+   "question": "Does a small model that knows meaning beat plain word matching at hearing \"stop\"?",
+   "answer": "can't tell",
+   "finding": "Words alone missed 11 of 200. Adding a small meaning model missed 20. Adding a bigger one missed 4, but that was tried afterward.",
+   "limit": "One exam, and cutoffs were picked on it.",
+   "try_again_when": "You can test the bigger model on a fresh exam.",
+   "hardware": "Intel N100 laptop, 16 GB",
+   "data": "500 made-up caller lines",
+   "check": "python3 8-stop-fresh-exam/check.py",
+   "reuse": "reference",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/call-without-ai",
+    "path": "8-stop-fresh-exam/README.md",
+    "commit": "4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2",
+    "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
   },
@@ -141,7 +204,7 @@
    "id": "voice-reserve-worker",
    "topic": "Voice timing",
    "question": "Does keeping one speech worker free make a voice agent answer sooner?",
-   "answer": "no",
+   "answer": "no for whole replies, can't tell for first sentences",
    "finding": "Busy-worker collisions fell from 91% to 18%. Callers did not wait less.",
    "limit": "One laptop, one voice, light load.",
    "try_again_when": "Many callers finish at once, or speech is slower than real time.",
@@ -153,7 +216,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
     "must_contain": "dropped from 91% to 18%"
    },
    "production_ready": false
@@ -174,7 +237,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "study13/README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
     "must_contain": "changed the slowest 5% of waits by +223 ms"
    },
    "production_ready": false
@@ -195,7 +258,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "study11/README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
     "must_contain": "Don't follow this page's advice for slow voices"
    },
    "production_ready": false
@@ -204,7 +267,7 @@
    "id": "voice-just-enough-modest",
    "topic": "Voice timing",
    "question": "Does preparing \"just enough\" sentences help a voice a bit slower than real time?",
-   "answer": "overturned",
+   "answer": "didn't repeat",
    "finding": "It cut silence by 49 ms against first sentence only, but the two machines disagreed.",
    "limit": "It did not repeat in the next study.",
    "try_again_when": "Never on its own. Use the next study.",
@@ -216,7 +279,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "study12/README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
     "must_contain": "didn't repeat at plain speed"
    },
    "production_ready": false
@@ -237,7 +300,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "study14/README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
     "must_contain": "+374 ms more silence per reply"
    },
    "production_ready": false
@@ -247,8 +310,8 @@
    "topic": "Voice timing",
    "question": "Should later sentences wait until they are very likely to be needed?",
    "answer": "yes, simulator only",
-   "finding": "Less total silence at every speed. At the slowest voice replies start 383 ms sooner and then pause 339 ms more inside.",
-   "limit": "Simulator only, and that simulator was wrong about a slow voice before.",
+   "finding": "Less total silence at every speed. At the slowest voice replies start 388 ms sooner and then pause 340 ms more inside.",
+   "limit": "Simulator only, and that simulator was wrong about a slow voice before. The gain at normal speed, 5 ms, is likely too small to hear.",
    "try_again_when": "It has been run on a real slow voice.",
    "hardware": "simulator",
    "data": "simulated callers",
@@ -258,8 +321,8 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/voice-agent-reserve-study",
     "path": "study15/README.md",
-    "commit": "867d63707804f8d2fc83e13847ac07bf3ae96561",
-    "must_contain": "a reply starts 383 ms sooner than with just enough"
+    "commit": "b721351f2351972b3a318837b7f283a5ca2c0154",
+    "must_contain": "a reply starts 388 ms sooner than with just enough"
    },
    "production_ready": false
   },
@@ -288,7 +351,7 @@
    "id": "schedule-archive",
    "topic": "Voice timing",
    "question": "Does keeping an archive of rules beat random search?",
-   "answer": "no",
+   "answer": "not reliably",
    "finding": "Two runs disagreed, and a textbook method was best both times.",
    "limit": "Small one-machine problems.",
    "try_again_when": "No textbook method covers your problem.",
@@ -321,7 +384,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v2/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "changed **0 of 512** decisions"
    },
    "production_ready": false
@@ -342,7 +405,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v3/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "The final-token transplant flipped **96/96** decisions"
    },
    "production_ready": false
@@ -363,7 +426,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v4/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "flipped 0 of 128 routes at each tested block"
    },
    "production_ready": false
@@ -384,7 +447,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v5/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "**347/360** replication cases"
    },
    "production_ready": false
@@ -395,7 +458,7 @@
    "question": "Where does the decision turn into the answer letter?",
    "answer": "yes",
    "finding": "One token holds the decision at block 14 and the letter at block 15.",
-   "limit": "One small trained model.",
+   "limit": "One small trained model. 34 of 64 test prompts share a layout with training, and the answer letter is the only readout.",
    "try_again_when": "You have another model to test.",
    "hardware": "free Kaggle graphics",
    "data": "made-up routing cases",
@@ -405,7 +468,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v11/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "the last token of the prompt holds the decision"
    },
    "production_ready": false
@@ -426,7 +489,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v12/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "Does the handover stay in the same place?"
    },
    "production_ready": false
@@ -447,7 +510,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v10/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "0.893 for own word and 0.911 for inside"
    },
    "production_ready": false
@@ -468,7 +531,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/allowed-choices/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "326 to 291 of 400"
    },
    "production_ready": false
@@ -489,7 +552,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/find-in-file/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "29.4% of the time with today's cut and 61.0% with find"
    },
    "production_ready": false
@@ -499,9 +562,9 @@
    "topic": "Getting good work from small models",
    "question": "Does showing the real file path fix failed file jobs?",
    "answer": "yes",
-   "finding": "With thinking on, it went from 21 to 82 of 102 jobs. Opening the file in code as well got 86, too close to call.",
+   "finding": "Showing the real path took it from 21 to 62 of 102 jobs. Letting the model think as well got 82. Opening the file in code on top of that got 86, too close to call.",
    "limit": "Mostly short files. One small model.",
-   "try_again_when": "Your prompts have no example values in them.",
+   "try_again_when": "Your prompt contains an example value.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "102 made-up jobs",
    "check": null,
@@ -509,9 +572,9 @@
    "superseded_by": null,
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
-    "path": "README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
-    "must_contain": "took it from 21 right to 82"
+    "path": "results/whole-jobs-2/README.md",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
+    "must_contain": "| Real path | 62 |"
    },
    "production_ready": false
   },
@@ -531,7 +594,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/whole-jobs-google/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "Flash-Lite got 2 of 66 file jobs right"
    },
    "production_ready": false
@@ -552,7 +615,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/decision-readout/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "returned short decision codes about 19% faster than JSON"
    },
    "production_ready": false
@@ -573,7 +636,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-assistant-stream/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "Only one reply had both a useful opening and a grounded full answer"
    },
    "production_ready": false
@@ -594,7 +657,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-assistant-voice/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "about seven seconds of silence after that line"
    },
    "production_ready": false
@@ -615,7 +678,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-coder-feedback/README.md",
-    "commit": "a40b6d918be16ff6706af4a67098c2ec5bb31b36",
+    "commit": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
     "must_contain": "apply cleanly, and still get the behavior wrong"
    },
    "production_ready": false
@@ -646,8 +709,8 @@
    "topic": "Speed on a cheap laptop",
    "question": "Does one busy program slow a local model?",
    "answer": "yes",
-   "finding": "From 4.17 to 0.27 tokens a second with a thread on every processor. One thread fewer fixed it.",
-   "limit": "A few programs and two machines.",
+   "finding": "From 4.17 to 0.27 tokens a second with a thread on every processor. One thread fewer fixed it beside one busy program, and helped less with two or more.",
+   "limit": "The busy programs were small loops, on two machines.",
    "try_again_when": "You change the program that runs the model.",
    "hardware": "Intel N100 laptop, 16 GB, GitHub machine",
    "data": "speed runs",
@@ -667,8 +730,8 @@
    "topic": "Speed on a cheap laptop",
    "question": "Can the built-in graphics chip help?",
    "answer": "yes",
-   "finding": "Reading the prompt was 37 to 67% faster, and writing was no slower.",
-   "limit": "One model, speed only.",
+   "finding": "Reading the prompt was 37 to 67% faster. Writing matched on one model and was 13 to 31% slower on four others.",
+   "limit": "Speed only.",
    "try_again_when": "You use a different laptop chip.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "speed runs",
@@ -794,7 +857,7 @@
    "question": "Can you trust an agent's score on public code?",
    "answer": "no",
    "finding": "9 of 21 passes came after the agent had read the real fix.",
-   "limit": "Six tasks, free models.",
+   "limit": "Six tasks, free models. Seeing the fix does not prove the agent needed it.",
    "try_again_when": "Always. Check what the agent opened before you believe its score.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "6 real code changes",
@@ -846,7 +909,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "one-missing-rule/README.md",
-    "commit": "218d41ff7e4d11602dfa14b769f2cf4369ae18bb",
+    "commit": "b10c4626201de66c8aa65df26e6f1c83bdbc3890",
     "must_contain": "It broke that rule 5 times in 12 tries"
    },
    "production_ready": false
@@ -854,8 +917,8 @@
   {
    "id": "hidden-tests-skipped",
    "topic": "Working with agents",
-   "question": "Do hidden tests get run when nothing forces it?",
-   "answer": "no",
+   "question": "Do hidden tests get closed out when nothing forces it?",
+   "answer": "often not",
    "finding": "Before the last day, 1 of 7 hidden test suites had a passing record.",
    "limit": "One project, one person.",
    "try_again_when": "Your tools block \"done\" until the hidden tests pass.",
