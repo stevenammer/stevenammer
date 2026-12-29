@@ -16,21 +16,21 @@ AI agents ran most of the experiments and wrote this index.
 - A small trained word matcher got 66% and 71% right on two exams. The old phrase lists got 47% and 48%.
 - **Limit:** Made-up callers, and one writer made both exams. About a third of lines are still wrong. It is worse on dates, and on price in the first exam.
 - **Try again when:** You have real, consented caller lines to test on.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/1-understanding/README.md) · check it: `python3 1-understanding/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/1-understanding/README.md) · check it: `python3 1-understanding/check.py`
 
 <a id="call-reader-not-connected"></a>
 **Does a better reader help once it is wired into the call?** Mixed.
 - Lines read right went from 32% to 45%. More requests for a person went unanswered in whole calls. The older reader had never changed a reply at all.
 - **Limit:** Callers did not react to what the seller said. The call records are private, so the check only reads published results.
 - **Try again when:** Always. Check that a new part changes the output before you credit it.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/2-reader-nobody-listened-to/README.md) · check it: `python3 2-reader-nobody-listened-to/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/2-reader-nobody-listened-to/README.md) · check it: `python3 2-reader-nobody-listened-to/check.py`
 
 <a id="call-answer-first"></a>
 **Does answering the caller before the script help?** Yes.
 - Replies that answered went from 22.6% to 33.2%. The first count said 51.8%, because it gave credit for "I don't know".
 - **Limit:** AI callers and an AI marker. Three changes were tested together. The 16 unread callers alone were too close to call, and lines without a question mark may do worse.
 - **Try again when:** You can test on people, or test each fix by itself.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/3-answer-first/README.md) · check it: `python3 3-answer-first/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/3-answer-first/README.md) · check it: `python3 3-answer-first/check.py`
 
 <a id="call-stop-requests"></a>
 **Can rules hear "stop calling me" in unusual words?** No.
@@ -38,42 +38,42 @@ AI agents ran most of the experiments and wrote this index.
 - **Limit:** That exam was scored three times. A fresh one did much worse.
 - **Try again when:** Never on its own. Use the fresh exam.
 - **Newer result:** [Does hearing "stop calling me" hold up on lines it has never seen?](#call-stop-fresh)
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/4-stop-calling-me/README.md) · check it: `python3 4-stop-calling-me/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/4-stop-calling-me/README.md) · check it: `python3 4-stop-calling-me/check.py`
 
 <a id="call-recorded-lines"></a>
 **Can sentences be recorded before the call and joined live?** Yes, for speed.
-- For the lines these calls used, joining took under 1 ms. Making a reply live took about 3 seconds in the middle case.
-- **Limit:** This is the joining step only, not the whole wait. Nobody has judged how it sounds.
+- In eight whole calls, all 71 replies were ready within half a second. Made live, 17 of 41 took longer than 600 ms.
+- **Limit:** Typed, made-up callers, one at a time. It leaves out hearing the caller, and nobody has judged how the joins sound.
 - **Try again when:** People have compared joined and whole lines by ear.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/5-recorded-lines/README.md) · check it: `python3 5-recorded-lines/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/5-recorded-lines/README.md) · check it: `python3 5-recorded-lines/check.py`
 
 <a id="call-follow-words"></a>
 **Does following the caller's words beat preparing five guesses?** No.
 - Up 3.0 and 0.1 points. Doing both was best.
 - **Limit:** Assumes perfect hearing and free audio.
 - **Try again when:** You can measure it with real speech recognition.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/6-getting-ready-early/README.md) · check it: `python3 6-getting-ready-early/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/6-getting-ready-early/README.md) · check it: `python3 6-getting-ready-early/check.py`
 
 <a id="call-topics"></a>
 **Can a small trained matcher tell which question a caller is asking?** Not yet.
 - On a fresh exam, right replies went from 38.0% to 66.3%. But 3.8% of questions still got "take you off the list?" or an ended call, and the limit was 2%.
 - **Limit:** Made-up single lines. An honest "I don't know" counts as right for questions the seller has no facts for.
 - **Try again when:** The next fresh exam is scored.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/7-what-are-they-asking/README.md) · check it: `python3 7-what-are-they-asking/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/7-what-are-they-asking/README.md) · check it: `python3 7-what-are-they-asking/check.py`
 
 <a id="call-stop-fresh"></a>
 **Does hearing "stop calling me" hold up on lines it has never seen?** No.
 - It ignored 30 of 200 requests. The limit was 5. Most of the ignored ones were indirect, like "Desist."
 - **Limit:** Made-up single lines, not calls.
 - **Try again when:** You have a new way to catch indirect requests, and a fresh exam.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/8-stop-fresh-exam/README.md) · check it: `python3 8-stop-fresh-exam/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/8-stop-fresh-exam/README.md) · check it: `python3 8-stop-fresh-exam/check.py`
 
 <a id="call-words-or-meaning"></a>
 **Does a small model that knows meaning beat plain word matching at hearing "stop"?** Can't tell.
 - Words alone missed 11 of 200. Adding a small meaning model missed 20. Adding a bigger one missed 4, but that was tried afterward.
 - **Limit:** One exam, and cutoffs were picked on it.
 - **Try again when:** You can test the bigger model on a fresh exam.
-- [Evidence](https://github.com/stevenammer/call-without-ai/blob/4f0d704d1dc5e1501deaed6aa7df3e635b98b3a2/8-stop-fresh-exam/README.md) · check it: `python3 8-stop-fresh-exam/check.py`
+- [Evidence](https://github.com/stevenammer/call-without-ai/blob/0bcca5f8647780927cbd60b01109f7a67e0e054c/8-stop-fresh-exam/README.md) · check it: `python3 8-stop-fresh-exam/check.py`
 
 ## Voice timing
 
