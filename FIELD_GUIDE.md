@@ -38,6 +38,8 @@ If you're reading this because you're hiring for training, enablement or call ce
 
 ## How to check me
 
+The short way in is [one list of everything I've tested](research/README.md), failures included.
+
 Every project has three things:
 
 - **A README** that says what I wanted to happen.
