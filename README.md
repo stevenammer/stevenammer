@@ -40,6 +40,7 @@ A free, open-source way for the people at a company to fix the problems everybod
 - **[Local agents experiment](https://github.com/stevenammer/local-agents-experiment):** can free and local models write the code so the expensive model only has to think? Early screening numbers, and so far the most useful finding is that my own ruler was broken.
 - **[Routing model surgery](https://github.com/stevenammer/routing-model-surgery):** can you edit one spot inside a small AI model to change whether it sends a request to the cloud? I trained it until it got 512 of 512 right, and the edit still flipped 0 of 512.
 - **[Voice agent reserve study](https://github.com/stevenammer/voice-agent-reserve-study):** does keeping one speech worker free make a voice AI answer faster on a cheap laptop? It cut worker collisions from 91% to 18%, and callers didn't wait one bit less.
+- **[A call without AI](https://github.com/stevenammer/call-without-ai):** how much of a phone sales call can run on plain rules, with no AI thinking while the caller waits? It got better at answering people, by about a third of what I first counted. It isn't ready for a real caller yet.
 
 ## Archive
 
