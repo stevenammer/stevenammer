@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -90,7 +90,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
@@ -111,7 +111,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "| Recorded, eight other calls | 71 | 71 |"
    },
    "production_ready": false
@@ -132,7 +132,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "the answer is no"
    },
    "production_ready": false
@@ -143,7 +143,7 @@
    "question": "Can a small trained matcher tell which question a caller is asking?",
    "answer": "not yet",
    "finding": "On a fresh exam, right replies went from 38.0% to 66.3%. But 3.8% of questions still got \"take you off the list?\" or an ended call, and the limit was 2%.",
-   "limit": "Made-up single lines. An honest \"I don't know\" counts as right for questions the seller has no facts for.",
+   "limit": "Made-up single lines. An honest \"I don't know\" counts as right for ten kinds. On the other 14, it went from 25% to 61%.",
    "try_again_when": "The next fresh exam is scored.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "600 made-up caller lines",
@@ -153,7 +153,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "7-what-are-they-asking/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "went from 38.0% to 66.3%"
    },
    "production_ready": false
@@ -163,7 +163,7 @@
    "topic": "Phone calls on rules",
    "question": "Does hearing \"stop calling me\" hold up on lines it has never seen?",
    "answer": "no",
-   "finding": "It ignored 30 of 200 requests. The limit was 5. Most of the ignored ones were indirect, like \"Desist.\"",
+   "finding": "It ignored 30 of 200 requests. The limit was 5. All the ignored ones were indirect, like \"Desist.\"",
    "limit": "Made-up single lines, not calls.",
    "try_again_when": "You have a new way to catch indirect requests, and a fresh exam.",
    "hardware": "Intel N100 laptop, 16 GB",
@@ -174,7 +174,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "the engine ignored 30 of 200 requests to stop"
    },
    "production_ready": false
@@ -195,7 +195,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "0bcca5f8647780927cbd60b01109f7a67e0e054c",
+    "commit": "5fabf6968337bf2a9c674364f500522dbc0c48eb",
     "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
