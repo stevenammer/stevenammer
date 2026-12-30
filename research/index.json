@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -90,7 +90,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
@@ -111,7 +111,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "| Recorded, eight other calls | 71 | 71 |"
    },
    "production_ready": false
@@ -132,7 +132,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "the answer is no"
    },
    "production_ready": false
@@ -142,7 +142,7 @@
    "topic": "Phone calls on rules",
    "question": "Can a small trained matcher tell which question a caller is asking?",
    "answer": "not yet",
-   "finding": "On three fresh exams, right replies went up 22 to 29 points, to between 64% and 71%. People who talk in fragments got 46%. From 2.8% to 3.8% of questions still got \"take you off the list?\" or an ended call. The limit was 2%.",
+   "finding": "On three fresh exams, right replies went up 22 to 29 points, to between 64% and 71%. Made-up fragment lines got 46%. From 2.8% to 3.8% of questions still got \"take you off the list?\" or an ended call. The limit was 2%.",
    "limit": "Made-up single lines. An honest \"I don't know\" counts as right for ten of the 24 kinds.",
    "try_again_when": "You can test on what real people say out loud.",
    "hardware": "Intel N100 laptop, 16 GB",
@@ -153,7 +153,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "7-what-are-they-asking/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "| Second, another writer | 469 | 42.6% | 71.4% |"
    },
    "production_ready": false
@@ -174,7 +174,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "the engine ignored 30 of 200 requests to stop"
    },
    "production_ready": false
@@ -185,7 +185,7 @@
    "question": "Does a small model that knows meaning hear more \"stop calling me\" requests?",
    "answer": "yes",
    "finding": "Words plus meaning missed 18 of 250. Words alone missed 47. It bothered 15 other callers, against 22. A smaller copy takes 25 ms a line and missed 21.",
-   "limit": "Still too many missed for real callers. One AI wrote both the exam and the lines the cutoffs came from.",
+   "limit": "I asked for the kind of lines words had missed before, so the exam favored meaning. Still too many missed for real callers. One AI wrote both the exam and the lines the cutoffs came from.",
    "try_again_when": "A different writer, or real people, can supply the test lines.",
    "hardware": "Intel N100 laptop, 16 GB",
    "data": "500 made-up caller lines",
@@ -195,7 +195,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "9-words-and-meaning/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "from 47 of 250 to 18"
    },
    "production_ready": false
@@ -216,7 +216,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "e87d35b2e7a506777f79c2450e46c531773f4a07",
+    "commit": "9672a75d4be4203fc7134d526b4b3ba948b3bfc1",
     "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
