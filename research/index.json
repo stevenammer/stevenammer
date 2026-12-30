@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -90,7 +90,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
@@ -100,7 +100,7 @@
    "topic": "Phone calls on rules",
    "question": "Can sentences be recorded before the call and joined live?",
    "answer": "yes, for speed",
-   "finding": "In eight whole calls, all 71 replies were ready within half a second. Made live, 17 of 41 took longer than 600 ms.",
+   "finding": "In eight whole calls, all 71 replies were ready within half a second. Made live, 17 of 41 took 5 to 16 seconds.",
    "limit": "Typed, made-up callers, one at a time. It leaves out hearing the caller, and nobody has judged how the joins sound.",
    "try_again_when": "People have compared joined and whole lines by ear.",
    "hardware": "Intel N100 laptop, 16 GB",
@@ -111,7 +111,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "| Recorded, eight other calls | 71 | 71 |"
    },
    "production_ready": false
@@ -132,7 +132,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "the answer is no"
    },
    "production_ready": false
@@ -153,7 +153,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "7-what-are-they-asking/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "| Second, another writer | 469 | 42.6% | 71.4% |"
    },
    "production_ready": false
@@ -174,8 +174,29 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "the engine ignored 30 of 200 requests to stop"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "call-stop-meaning",
+   "topic": "Phone calls on rules",
+   "question": "Does a small model that knows meaning hear more \"stop calling me\" requests?",
+   "answer": "yes",
+   "finding": "Words plus meaning missed 18 of 250. Words alone missed 47. It bothered 15 other callers, against 22.",
+   "limit": "Still too many missed for real callers. One AI wrote both the exam and the lines the cutoffs came from.",
+   "try_again_when": "A different writer, or real people, can supply the test lines.",
+   "hardware": "Intel N100 laptop, 16 GB",
+   "data": "500 made-up caller lines",
+   "check": "python3 9-words-and-meaning/check.py",
+   "reuse": "reusable",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/call-without-ai",
+    "path": "9-words-and-meaning/README.md",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
+    "must_contain": "from 47 of 250 to 18"
    },
    "production_ready": false
   },
@@ -195,7 +216,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "2c4728dee8c5ee1a7889c7771fad7de0f1e9fb5e",
+    "commit": "724e95dd381e3f269e70b40ab12f0f8fd416be17",
     "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
