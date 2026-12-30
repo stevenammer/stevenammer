@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -90,7 +90,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
@@ -111,7 +111,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "| Recorded, eight other calls | 71 | 71 |"
    },
    "production_ready": false
@@ -132,7 +132,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "the answer is no"
    },
    "production_ready": false
@@ -153,7 +153,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "7-what-are-they-asking/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "| Second, another writer | 469 | 42.6% | 71.4% |"
    },
    "production_ready": false
@@ -174,7 +174,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "the engine ignored 30 of 200 requests to stop"
    },
    "production_ready": false
@@ -195,7 +195,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "9-words-and-meaning/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "from 47 of 250 to 18"
    },
    "production_ready": false
@@ -216,7 +216,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "10-whole-calls/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "It turned none of the six employees away"
    },
    "production_ready": false
@@ -237,7 +237,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "11-get-me-a-person/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "it still missed 57 of 200 on the hardest exam"
    },
    "production_ready": false
@@ -258,7 +258,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "12-say-that-again/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "Practice carried over to a writer whose repeat requests"
    },
    "production_ready": false
@@ -279,8 +279,29 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "13-three-checks/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "On 80 more it mostly fell apart."
+   },
+   "production_ready": false
+  },
+  {
+   "id": "call-cut-off",
+   "topic": "Phone calls on rules",
+   "question": "Does the seller answer when you talk over it?",
+   "answer": "yes",
+   "finding": "On 150 fresh interruptions it answered 65 of 70 questions, up from 26, and heard every stop.",
+   "limit": "Any response to the question counts, even \"I don't know\". Always the same moment in the call. Typed lines.",
+   "try_again_when": "You have real recordings of people interrupting.",
+   "hardware": "Intel N100 laptop, 16 GB",
+   "data": "190 made-up interruptions",
+   "check": "python3 14-cut-off/check.py",
+   "reuse": "reusable",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/call-without-ai",
+    "path": "14-cut-off/README.md",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
+    "must_contain": "it answered 65 of 70 questions, up from 26"
    },
    "production_ready": false
   },
@@ -300,7 +321,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "e8da7153200b48565e8770364bc77f293abfd05f",
+    "commit": "ce0a95a51f950cf3e333a81d3895dba1af650abf",
     "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
