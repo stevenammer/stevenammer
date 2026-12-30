@@ -1255,7 +1255,7 @@
    "topic": "Working with agents",
    "question": "Do steps learned from past examples beat a plain checklist at spotting what changed in a project folder?",
    "answer": "no",
-   "finding": "Learned steps scored 0.37 and hand-written checks scored 0.45. The better one found 31 of 103 things.",
+   "finding": "Learned steps scored 0.34 to 0.52 over 20 seeds and hand-written checks scored 0.45. Learned steps raised more false alarms every time.",
    "limit": "One writer made the hidden set. The learned steps were simple rules.",
    "try_again_when": "You have a different kind of learning to try, on a new set.",
    "hardware": "any computer",
@@ -1266,8 +1266,8 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "learned-steps/README.md",
-    "commit": "79177fe91bfe9499910ccb19890bc869e8f45446",
-    "must_contain": "learned from past examples scored 0.37"
+    "commit": "3fa0746665549914ff836ab6caf6e7cd471e1329",
+    "must_contain": "Steps learned from past examples scored anywhere from 0.34 to 0.52"
    },
    "production_ready": false
   },
@@ -1287,7 +1287,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "one-missing-rule/README.md",
-    "commit": "79177fe91bfe9499910ccb19890bc869e8f45446",
+    "commit": "3fa0746665549914ff836ab6caf6e7cd471e1329",
     "must_contain": "It broke that rule 5 times in 12 tries"
    },
    "production_ready": false

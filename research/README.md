@@ -444,17 +444,17 @@ AI agents ran most of the experiments and wrote this index.
 
 <a id="learned-steps"></a>
 **Do steps learned from past examples beat a plain checklist at spotting what changed in a project folder?** No.
-- Learned steps scored 0.37 and hand-written checks scored 0.45. The better one found 31 of 103 things.
+- Learned steps scored 0.34 to 0.52 over 20 seeds and hand-written checks scored 0.45. Learned steps raised more false alarms every time.
 - **Limit:** One writer made the hidden set. The learned steps were simple rules.
 - **Try again when:** You have a different kind of learning to try, on a new set.
-- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/79177fe91bfe9499910ccb19890bc869e8f45446/learned-steps/README.md) · check it: `python3 learned-steps/check.py`
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/3fa0746665549914ff836ab6caf6e7cd471e1329/learned-steps/README.md) · check it: `python3 learned-steps/check.py`
 
 <a id="missing-rule"></a>
 **Does telling a builder one missing rule fix it?** Can't tell.
 - It broke the rule 5 times in 12, down from 7.
 - **Limit:** Six app ideas, one small model.
 - **Try again when:** You have more ideas, or the checker sends its complaint back.
-- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/79177fe91bfe9499910ccb19890bc869e8f45446/one-missing-rule/README.md) · check it: `python3 one-missing-rule/check.py`
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/3fa0746665549914ff836ab6caf6e7cd471e1329/one-missing-rule/README.md) · check it: `python3 one-missing-rule/check.py`
 
 <a id="hidden-tests-skipped"></a>
 **Do hidden tests get closed out when nothing forces it?** Often not.
