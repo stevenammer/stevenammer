@@ -1413,7 +1413,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "learned-steps/README.md",
-    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
+    "commit": "c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04",
     "must_contain": "Steps learned from past examples scored anywhere from 0.34 to 0.52"
    },
    "production_ready": false
@@ -1434,7 +1434,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "what-changed/README.md",
-    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
+    "commit": "c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04",
     "must_contain": "gave a good report on 46 of 61 made-up work folders"
    },
    "production_ready": false
@@ -1455,7 +1455,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "one-missing-rule/README.md",
-    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
+    "commit": "c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04",
     "must_contain": "It broke that rule 5 times in 12 tries"
    },
    "production_ready": false
@@ -1478,6 +1478,27 @@
     "path": "docs/STUDY.md",
     "commit": "9e99bec99ed41f236c02a7fb2de1b204c0f10fac",
     "must_contain": "1 of 7 suites had a passing record"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "fact-still-holds",
+   "topic": "Working with agents",
+   "question": "Can plain code tell when a saved fact has gone out of date?",
+   "answer": "only if its own line changed",
+   "finding": "Two builds never called a fact good after its source line changed or went away (50 of 50). They caught 10 and 14 of 30 new lines that contradicted it. The bar was 18.",
+   "limit": "Made-up notes of 3 to 8 lines, one AI writer, no person marking.",
+   "try_again_when": "Something that understands meaning reads each new line.",
+   "hardware": "any computer",
+   "data": "120 made-up note changes",
+   "check": "python3 does-the-fact-still-hold/score_claims.py does-the-fact-still-hold/exam.jsonl does-the-fact-still-hold/out/duet.jsonl",
+   "reuse": "reference",
+   "superseded_by": null,
+   "evidence": {
+    "repo": "https://github.com/stevenammer/agent-workflow-notes",
+    "path": "does-the-fact-still-hold/README.md",
+    "commit": "c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04",
+    "must_contain": "one caught 10 of 30 and the other 14 of 30"
    },
    "production_ready": false
   }

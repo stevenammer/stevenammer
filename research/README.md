@@ -1,6 +1,6 @@
 # What I've tested, and what happened
 
-70 small experiments, failures included. Look here before you spend a weekend finding out the same thing.
+71 small experiments, failures included. Look here before you spend a weekend finding out the same thing.
 
 **None of this is ready for production.** Most of it ran on one cheap laptop or a free cloud machine, on made-up data. Each entry says what would make the question worth asking again.
 
@@ -497,21 +497,21 @@ AI agents ran most of the experiments and wrote this index.
 - Learned steps scored 0.34 to 0.52 over 20 seeds and hand-written checks scored 0.45. Learned steps raised more false alarms every time.
 - **Limit:** One writer made the hidden set. The learned steps were simple rules.
 - **Try again when:** You have a different kind of learning to try, on a new set.
-- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/4167ffb834abb5372776ae0f3029f0228a700ea7/learned-steps/README.md) · check it: `python3 learned-steps/check.py`
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04/learned-steps/README.md) · check it: `python3 learned-steps/check.py`
 
 <a id="what-changed"></a>
 **Can a small model on a cheap laptop tell you what changed in a folder?** Yes, as a reading aid.
 - Good reports on 46 of 61 folders, against 3 for file names alone and 12 for quoting alarm words. It misled on 5.
 - **Limit:** Made-up folders, marked by two AI models and no person.
 - **Try again when:** You have real folders and a person to mark the reports.
-- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/4167ffb834abb5372776ae0f3029f0228a700ea7/what-changed/README.md) · check it: `python3 what-changed/score.py`
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04/what-changed/README.md) · check it: `python3 what-changed/score.py`
 
 <a id="missing-rule"></a>
 **Does telling a builder one missing rule fix it?** Can't tell.
 - It broke the rule 5 times in 12, down from 7.
 - **Limit:** Six app ideas, one small model.
 - **Try again when:** You have more ideas, or the checker sends its complaint back.
-- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/4167ffb834abb5372776ae0f3029f0228a700ea7/one-missing-rule/README.md) · check it: `python3 one-missing-rule/check.py`
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04/one-missing-rule/README.md) · check it: `python3 one-missing-rule/check.py`
 
 <a id="hidden-tests-skipped"></a>
 **Do hidden tests get closed out when nothing forces it?** Often not.
@@ -519,3 +519,10 @@ AI agents ran most of the experiments and wrote this index.
 - **Limit:** One project, one person.
 - **Try again when:** Your tools block "done" until the hidden tests pass.
 - [Evidence](https://github.com/stevenammer/ammerland/blob/9e99bec99ed41f236c02a7fb2de1b204c0f10fac/docs/STUDY.md)
+
+<a id="fact-still-holds"></a>
+**Can plain code tell when a saved fact has gone out of date?** Only if its own line changed.
+- Two builds never called a fact good after its source line changed or went away (50 of 50). They caught 10 and 14 of 30 new lines that contradicted it. The bar was 18.
+- **Limit:** Made-up notes of 3 to 8 lines, one AI writer, no person marking.
+- **Try again when:** Something that understands meaning reads each new line.
+- [Evidence](https://github.com/stevenammer/agent-workflow-notes/blob/c62a7ef0e1adf8b07b9761ca6e142d77f30a8e04/does-the-fact-still-hold/README.md) · check it: `python3 does-the-fact-still-hold/score_claims.py does-the-fact-still-hold/exam.jsonl does-the-fact-still-hold/out/duet.jsonl`
