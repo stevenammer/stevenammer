@@ -27,7 +27,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "1-understanding/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "got 65.8% and 71.3% right on two exams"
    },
    "production_ready": false
@@ -48,7 +48,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "2-reader-nobody-listened-to/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "the engine used matched phrases"
    },
    "production_ready": false
@@ -69,7 +69,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "3-answer-first/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "answered replies went from 22.6% to 33.2%"
    },
    "production_ready": false
@@ -90,7 +90,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "4-stop-calling-me/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "The best hint here ignored 13 of 200 stops"
    },
    "production_ready": false
@@ -111,7 +111,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "5-recorded-lines/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "| Recorded, eight other calls | 71 | 71 |"
    },
    "production_ready": false
@@ -132,7 +132,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "6-getting-ready-early/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "the answer is no"
    },
    "production_ready": false
@@ -153,7 +153,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "7-what-are-they-asking/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "| Second, another writer | 469 | 42.6% | 71.4% |"
    },
    "production_ready": false
@@ -174,7 +174,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "the engine ignored 30 of 200 requests to stop"
    },
    "production_ready": false
@@ -195,7 +195,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "9-words-and-meaning/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "from 47 of 250 to 18"
    },
    "production_ready": false
@@ -216,7 +216,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "10-whole-calls/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "It turned none of the six employees away"
    },
    "production_ready": false
@@ -237,7 +237,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "11-get-me-a-person/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "it still missed 57 of 200 on the hardest exam"
    },
    "production_ready": false
@@ -258,7 +258,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "12-say-that-again/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "Practice carried over to a writer whose repeat requests"
    },
    "production_ready": false
@@ -279,7 +279,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "13-three-checks/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "On 80 more it mostly fell apart."
    },
    "production_ready": false
@@ -300,7 +300,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "14-cut-off/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "it picked up 65 of 70 questions, up from 26"
    },
    "production_ready": false
@@ -321,7 +321,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "15-answers-back/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "my fix for that did nothing on new people"
    },
    "production_ready": false
@@ -342,7 +342,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "16-what-was-asked/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "Employees turned away went from 9 to 13 of 16."
    },
    "production_ready": false
@@ -363,7 +363,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "17-plain-yes/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "went from 10 to 15 of 16"
    },
    "production_ready": false
@@ -384,7 +384,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "18-whats-their-name/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "went from 16 to 27 of 34"
    },
    "production_ready": false
@@ -405,7 +405,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "19-dont-record-me/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "missing one in six is missing one in six"
    },
    "production_ready": false
@@ -426,7 +426,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "20-no-commas/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "12 of 34 ordinary callers got past the opening checks"
    },
    "production_ready": false
@@ -447,7 +447,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "21-one-more-question/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "No list of words ends"
    },
    "production_ready": false
@@ -468,7 +468,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "22-is-that-okay-with-you/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "Stop guessing who minds being recorded."
    },
    "production_ready": false
@@ -489,7 +489,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "23-after-the-price/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "On a second writer, the same version did far better"
    },
    "production_ready": false
@@ -510,7 +510,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "24-past-the-price/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "It missed 7 of 9 checks on 30 made-up callers."
    },
    "production_ready": false
@@ -531,7 +531,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "25-a-third-writer/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "The fixes helped 21 of those lines and hurt none."
    },
    "production_ready": false
@@ -552,7 +552,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "26-about-one-thing/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "That dropped 82 of 200"
    },
    "production_ready": false
@@ -573,7 +573,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "27-the-same-no/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "The loop was in the shape of the call, not the words."
    },
    "production_ready": false
@@ -594,7 +594,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/call-without-ai",
     "path": "8-stop-fresh-exam/README.md",
-    "commit": "d20ffb16c3742ad61adc0534c8c6e2f76991f177",
+    "commit": "c3c7f77fa8980adfa05911a3fec728580e9c3b08",
     "must_contain": "| Words only | 11 |"
    },
    "production_ready": false
@@ -825,7 +825,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v2/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "changed **0 of 512** decisions"
    },
    "production_ready": false
@@ -846,7 +846,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v3/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "The final-token transplant flipped **96/96** decisions"
    },
    "production_ready": false
@@ -867,7 +867,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v4/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "flipped 0 of 128 routes at each tested block"
    },
    "production_ready": false
@@ -888,7 +888,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v5/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "**347/360** replication cases"
    },
    "production_ready": false
@@ -909,7 +909,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v11/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "the last token of the prompt holds the decision"
    },
    "production_ready": false
@@ -930,7 +930,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v14/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "it still got 63 of 64"
    },
    "production_ready": false
@@ -951,8 +951,29 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v12/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "Does the handover stay in the same place?"
+   },
+   "production_ready": false
+  },
+  {
+   "id": "surgery-answer-key",
+   "topic": "Inside small models",
+   "question": "Does this kind of cut find the right layer when the answer is known?",
+   "answer": "no",
+   "finding": "On a small built model, the first swap that flipped the answer was at step 0. The decision is written at step 5.",
+   "limit": "A built model is far tidier than a trained one, and a random push flipped up to 28 of 64, which our own rules would have thrown out.",
+   "try_again_when": "You report the first place an edit works as where a decision is made. It is only where swapping starts to matter.",
+   "hardware": "AI worker, cloud computer",
+   "data": "made-up routing cases",
+   "check": null,
+   "reuse": "reference",
+   "superseded_by": "surgery-handover",
+   "evidence": {
+    "repo": "https://github.com/stevenammer/routing-model-surgery",
+    "path": "results/answer-key/README.md",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
+    "must_contain": "our cut points at the wrong layer"
    },
    "production_ready": false
   },
@@ -972,7 +993,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v13/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "In ten of them, editing the last token for the answer letter first works at block 15"
    },
    "production_ready": false
@@ -993,7 +1014,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/v10/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "0.893 for own word and 0.911 for inside"
    },
    "production_ready": false
@@ -1014,7 +1035,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/allowed-choices/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "326 to 291 of 400"
    },
    "production_ready": false
@@ -1035,7 +1056,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/find-in-file/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "29.4% of the time with today's cut and 61.0% with find"
    },
    "production_ready": false
@@ -1056,7 +1077,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/whole-jobs-2/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "| Real path | 62 |"
    },
    "production_ready": false
@@ -1077,7 +1098,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/whole-jobs-google/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "Flash-Lite got 2 of 66 file jobs right"
    },
    "production_ready": false
@@ -1098,7 +1119,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/decision-readout/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "returned short decision codes about 19% faster than JSON"
    },
    "production_ready": false
@@ -1119,7 +1140,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-assistant-stream/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "Only one reply had both a useful opening and a grounded full answer"
    },
    "production_ready": false
@@ -1140,7 +1161,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-assistant-voice/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "about seven seconds of silence after that line"
    },
    "production_ready": false
@@ -1161,7 +1182,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/routing-model-surgery",
     "path": "results/local-coder-feedback/README.md",
-    "commit": "469a2efbf646cce5cabe5963d5b078917716ae1a",
+    "commit": "a1dc50039d4353f306a4944cb72ee468741f1ffa",
     "must_contain": "apply cleanly, and still get the behavior wrong"
    },
    "production_ready": false
@@ -1392,7 +1413,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "learned-steps/README.md",
-    "commit": "3fe5325f10ff8242558aef9d15d3172154eaeaae",
+    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
     "must_contain": "Steps learned from past examples scored anywhere from 0.34 to 0.52"
    },
    "production_ready": false
@@ -1413,7 +1434,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "what-changed/README.md",
-    "commit": "3fe5325f10ff8242558aef9d15d3172154eaeaae",
+    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
     "must_contain": "gave a good report on 46 of 61 made-up work folders"
    },
    "production_ready": false
@@ -1434,7 +1455,7 @@
    "evidence": {
     "repo": "https://github.com/stevenammer/agent-workflow-notes",
     "path": "one-missing-rule/README.md",
-    "commit": "3fe5325f10ff8242558aef9d15d3172154eaeaae",
+    "commit": "4167ffb834abb5372776ae0f3029f0228a700ea7",
     "must_contain": "It broke that rule 5 times in 12 tries"
    },
    "production_ready": false
